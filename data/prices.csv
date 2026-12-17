@@ -111,3 +111,5 @@ timestamp,item_id,source,price,status,error
 2026-12-17T03:30:10+00:00,airpods-pro-3,heise-preisvergleich,198.00,ok,
 2026-12-17T10:29:28+00:00,airpods-pro-3,geizhals,198.00,ok,
 2026-12-17T10:29:28+00:00,airpods-pro-3,heise-preisvergleich,198.00,ok,
+2026-12-17T16:54:28+00:00,airpods-pro-3,geizhals,198.00,ok,
+2026-12-17T16:54:28+00:00,airpods-pro-3,heise-preisvergleich,198.00,ok,
