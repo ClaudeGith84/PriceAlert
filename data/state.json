@@ -4,7 +4,7 @@
       "sources": {
         "geizhals": {
           "last_price": 198.0,
-          "last_ok": "2026-12-17T21:10:21+00:00"
+          "last_ok": "2026-12-18T00:30:40+00:00"
         },
         "heise-preisvergleich": {
           "last_price": 198.0,
@@ -15,7 +15,7 @@
       "failure_alert_sent": false,
       "best": 198.0,
       "best_source": "geizhals",
-      "last_ok": "2026-12-17T21:10:21+00:00",
+      "last_ok": "2026-12-18T00:30:40+00:00",
       "ref": 199.0,
       "started": "2026-11-23T20:03:48+00:00",
       "target_hit": false
