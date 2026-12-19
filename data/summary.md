@@ -1,6 +1,6 @@
 # Preisübersicht
 
-Stand: 19.12.2026 18:35 Uhr
+Stand: 19.12.2026 21:29 Uhr
 
 | Artikel | Aktuell | Shop | Tiefster | Zielpreis |
 |---|---|---|---|---|
@@ -9,5 +9,5 @@ Stand: 19.12.2026 18:35 Uhr
 Details je Shop:
 
 **Apple AirPods Pro 3**
-- geizhals: 198,00 € (zuletzt gelesen 19.12. 18:35)
-- heise-preisvergleich: 198,00 € (zuletzt gelesen 19.12. 07:55)
+- geizhals: 198,00 € (zuletzt gelesen 19.12. 21:29)
+- heise-preisvergleich: 198,00 € (zuletzt gelesen 19.12. 21:29)
